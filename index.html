@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jai Shriram Engineering College - Placement Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Jai Shriram Engineering College</h2>
+        <h1>Student Placement Dashboard</h1>
+    </header>
+
+    <main class="dashboard-container">
+        <!-- Statistics Section -->
+        <div class="stats-container">
+            <div class="stat-box">Total Students: <span id="total-count">0</span></div>
+            <div class="stat-box placed">Placed: <span id="placed-count">0</span></div>
+            <div class="stat-box not-placed">Not Placed: <span id="not-placed-count">0</span></div>
+        </div>
+
+        <!-- Registration Form -->
+        <section class="form-section">
+            <h3>Add New Student</h3>
+            <form id="student-form">
+                <div class="form-group">
+                    <label for="reg-no">Register Number</label>
+                    <input type="text" id="reg-no" placeholder="e.g., 103" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" placeholder="Enter Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="dept">Department</label>
+                    <select id="dept" required>
+                        <option value="" disabled selected>Select Department</option>
+                        <option value="CSE">CSE</option>
+                        <option value="IT">IT</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MECH">MECH</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="cgpa">CGPA (0 - 10)</label>
+                    <input type="number" id="cgpa" step="0.1" min="0" max="10" placeholder="e.g., 8.5" required>
+                </div>
+                <div class="form-group">
+                    <label for="status">Placement Status</label>
+                    <select id="status" required>
+                        <option value="Placed">Placed</option>
+                        <option value="Not Placed" selected>Not Placed</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-add">Add Student</button>
+            </form>
+        </section>
+
+        <!-- Student Table -->
+        <section class="table-section">
+            <div class="table-responsive">
+                <table id="student-table">
+                    <thead>
+                        <tr>
+                            <th>Register No</th>
+                            <th>Student Name</th>
+                            <th>Department</th>
+                            <th>CGPA</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <!-- Rows will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
